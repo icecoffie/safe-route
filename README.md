@@ -20,6 +20,7 @@ Dibangun pas hackathon, jadi banyak keputusan desain dioptimalisasi buat **demo-
 | **Aisyah Rahmawati** | Hacker (engineering) |
 
 ---
+![Download Here](assets/scan.png)
 
 ## Daftar Isi
 
